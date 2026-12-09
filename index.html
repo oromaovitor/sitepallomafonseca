@@ -3,14 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Pallomma Fonseca Advogada</title>
+<title>Advogada Previdenciarista On-line | Pallomma Fonseca · INSS</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Pallomma Fonseca, advogada previdenciarista. Aposentadoria, BPC/LOAS, auxílio-doença, pensão por morte e benefício negado pelo INSS. Atendimento on-line para todo o Brasil.">
+<link rel="canonical" href="https://pallommafonsecaadv.com.br/">
+<meta name="robots" content="index, follow, max-image-preview:large">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://pallommafonsecaadv.com.br/">
+<meta property="og:site_name" content="Pallomma Fonseca · Advogada">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:title" content="Pallomma Fonseca · Advogada Previdenciarista">
 <meta property="og:description" content="Aposentadoria, BPC/LOAS, auxílios, pensão por morte e benefício negado. Atendimento on-line para todo o Brasil.">
-<meta property="og:image" content="assets/capa-compartilhar.jpg">
+<meta property="og:image" content="https://pallommafonsecaadv.com.br/assets/capa-compartilhar.jpg">
+<meta property="og:image:alt" content="Logo Pallomma Fonseca, Advogada">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -21,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&family=Pinyon+Script&display=swap">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"LegalService","name":"Pallomma Fonseca Advocacia Previdenciária","description":"Advogada previdenciarista com atendimento on-line para todo o Brasil.","areaServed":"BR","telephone":"+55 24 99813-6025","email":"pallommafonseca.advogada@gmail.com","sameAs":["https://www.instagram.com/pallommafonseca_adv/"]}
+[{"@context": "https://schema.org", "@type": "LegalService", "@id": "https://pallommafonsecaadv.com.br/#escritorio", "name": "Pallomma Fonseca Advocacia Previdenciária", "description": "Advogada previdenciarista com atendimento on-line para todo o Brasil: aposentadoria, BPC/LOAS, auxílio-doença, auxílio-acidente, pensão por morte, revisão e benefício negado pelo INSS.", "url": "https://pallommafonsecaadv.com.br/", "image": "https://pallommafonsecaadv.com.br/assets/pallomma-topo.webp", "logo": "https://pallommafonsecaadv.com.br/assets/icone-180.png", "telephone": "+55 24 99813-6025", "email": "pallommafonseca.advogada@gmail.com", "areaServed": {"@type": "Country", "name": "Brasil"}, "availableLanguage": "pt-BR", "knowsAbout": ["Direito Previdenciário", "Aposentadoria", "BPC/LOAS", "Auxílio-doença", "Auxílio-acidente", "Pensão por morte", "Revisão de benefício", "Benefício negado pelo INSS"], "founder": {"@type": "Person", "name": "Pallomma Fonseca", "jobTitle": "Advogada previdenciarista", "identifier": "OAB/RJ 264.732", "sameAs": ["https://www.instagram.com/pallommafonseca_adv/"]}, "sameAs": ["https://www.instagram.com/pallommafonseca_adv/"]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Preciso ir até um escritório?", "acceptedAnswer": {"@type": "Answer", "text": "Não. O atendimento é todo on-line: conversa pelo WhatsApp, videochamada quando for preciso e envio de documentos por foto ou PDF."}}, {"@type": "Question", "name": "Moro em outro estado. Você pode me atender?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Os pedidos ao INSS e os processos previdenciários podem ser acompanhados de forma digital, então atendo pessoas de todo o Brasil."}}, {"@type": "Question", "name": "Quais documentos devo separar?", "acceptedAnswer": {"@type": "Answer", "text": "Para começar, normalmente: Documento com foto e CPF; Comprovante de residência; Carteira de trabalho; Extrato CNIS (no app Meu INSS); Laudos e exames, se o caso for de incapacidade; A carta do INSS, se o benefício foi negado"}}, {"@type": "Question", "name": "O INSS negou meu pedido. Ainda dá tempo?", "acceptedAnswer": {"@type": "Answer", "text": "Existe prazo para recorrer administrativamente, e também pode ser possível fazer um novo pedido ou entrar com ação judicial. O ideal é buscar orientação assim que receber a negativa."}}]}]
 </script>
 <style>
 /* Conceito: monograma "P" em losango como fio condutor; seções alternam vinho escuro e creme, foto em arco no topo, uma lupa que revela o que o extrato do INSS esconde. Identidade de marca única (sem tema escuro). */
@@ -777,8 +782,8 @@ fieldset.field{border:0;padding:0;margin:0}
         <h2 style="margin-top:14px">Comece pela sua <span class="script">mensagem</span></h2>
         <p style="margin-top:14px;max-width:32em">Preencha os campos e o WhatsApp abre com a mensagem pronta e organizada. Você só confirma o envio.</p>
         <form class="form" id="form" novalidate>
-          <div class="field"><label for="f-nome">Seu nome</label><input id="f-nome" name="nome" autocomplete="name" placeholder="Como posso te chamar?"></div>
-          <div class="field"><label for="f-cidade">Cidade / UF</label><input id="f-cidade" name="cidade" autocomplete="address-level2" placeholder="Ex.: Resende/RJ"></div>
+          <div class="field"><label for="f-nome">Seu nome</label><input id="f-nome" name="nome" maxlength="60" autocomplete="name" placeholder="Como posso te chamar?"></div>
+          <div class="field"><label for="f-cidade">Cidade / UF</label><input id="f-cidade" name="cidade" maxlength="60" autocomplete="address-level2" placeholder="Ex.: Resende/RJ"></div>
           <div class="field full"><label for="f-assunto">Assunto</label>
             <select id="f-assunto" name="assunto">
               <option>Aposentadoria</option>
@@ -855,7 +860,7 @@ fieldset.field{border:0;padding:0;margin:0}
     </div>
     <div class="foot-bottom">
       <span>© <span id="ano">2026</span> Pallomma Fonseca · Advogada. Conteúdo informativo; cada caso é analisado individualmente.</span>
-      <span>Site desenvolvido por Romão Creative Marketing</span>
+      <span>Site desenvolvido por <a href="https://creativeromao.vercel.app/" target="_blank" rel="noopener">Creative Romão</a></span>
     </div>
   </div>
 </footer>
@@ -1024,5 +1029,22 @@ fieldset.field{border:0;padding:0;margin:0}
 })();
 </script>
 
+<script>
+/* Medição (Google Analytics 4): cole o ID "G-XXXXXXX" abaixo e o site passa a contar os cliques. Vazio = nada é carregado. */
+(function(){
+  var GA_ID = "";
+  if(GA_ID){
+    var s=document.createElement("script"); s.async=true; s.src="https://www.googletagmanager.com/gtag/js?id="+GA_ID; document.head.appendChild(s);
+    window.dataLayer=window.dataLayer||[]; window.gtag=function(){dataLayer.push(arguments);}; gtag("js",new Date()); gtag("config",GA_ID);
+  }
+  function ev(nome,dados){ if(window.gtag) gtag("event",nome,dados); }
+  document.addEventListener("click",function(e){
+    var a=e.target.closest&&e.target.closest("a"); if(!a) return;
+    if(a.id==="form-send"){ if(a.href.indexOf("wa.me")>-1 && (document.getElementById("f-nome").value||"").trim()) ev("clique_whatsapp",{secao:"formulario"}); return; }
+    if(a.hasAttribute("data-wa")){ var sec=a.closest("section,header,footer"); ev("clique_whatsapp",{secao:a.getAttribute("data-wa"),local:(a.classList.contains("float-wa")?"botao-flutuante":(sec&&sec.id)||"pagina")}); return; }
+    if(a.href.indexOf("instagram.com")>-1) ev("clique_instagram",{});
+  },true);
+})();
+</script>
 </body>
 </html>
